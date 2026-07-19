@@ -24,6 +24,7 @@ under `domain_models/` for easier management.
 ```text
 .
 ├── plugin.json                       # GitHub Copilot
+├── package.json                      # OpenCode package entry
 ├── .claude-plugin/plugin.json        # Claude Code
 ├── .codex-plugin/plugin.json         # Codex
 ├── .zcode-plugin/plugin.json         # ZCode
@@ -132,23 +133,29 @@ repository URL again.
 
 ### Install
 
-Install directly from GitHub:
-
-```bash
-copilot plugin install LinnetCodes/grill-me
-```
-
-Or register this repository's marketplace first:
+Register the repository marketplace and install the plugin:
 
 ```bash
 copilot plugin marketplace add LinnetCodes/grill-me
 copilot plugin install grill-me@grill-me-marketplace
 ```
 
+This is the recommended installation method. The repository's marketplace was
+verified with GitHub Copilot CLI and exposes four skills.
+
+Direct installation also works:
+
+```bash
+copilot plugin install LinnetCodes/grill-me
+```
+
+However, Copilot CLI currently warns that direct plugin installs from
+repositories will be deprecated. Prefer the marketplace method above.
+
 ### Uninstall
 
 ```bash
-copilot plugin uninstall grill-me
+copilot plugin uninstall grill-me@grill-me-marketplace
 ```
 
 If it was installed from the marketplace and the marketplace is no longer
@@ -161,14 +168,14 @@ copilot plugin marketplace remove grill-me-marketplace
 ### Update
 
 ```bash
-copilot plugin update grill-me
+copilot plugin update grill-me@grill-me-marketplace
 ```
 
 To refresh the marketplace catalog first:
 
 ```bash
 copilot plugin marketplace update grill-me-marketplace
-copilot plugin update grill-me
+copilot plugin update grill-me@grill-me-marketplace
 ```
 
 ## OpenCode

@@ -1,0 +1,6 @@
+{
+  "name": "grill-me",
+  "version": "1.0.0",
+  "type": "module",
+  "main": ".opencode/plugins/grill-me.js"
+}

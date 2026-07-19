@@ -13,6 +13,10 @@ Add the Git repository plugin to your OpenCode configuration:
 The configuration can be project-level (`opencode.json`) or global
 (`~/.config/opencode/opencode.json`). Restart OpenCode after changing it.
 
+The repository includes a root `package.json` whose `main` field points to the
+OpenCode plugin entry:
+`.opencode/plugins/grill-me.js`.
+
 The plugin registers the repository's `skills/` directory, making these skills
 available through OpenCode's native `skill` tool:
 
