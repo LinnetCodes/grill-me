@@ -1,0 +1,10 @@
+{
+  "name": "grill-me",
+  "version": "1.0.0",
+  "description": "A Codex plugin for relentlessly stress-testing plans, decisions, and ideas.",
+  "author": {
+    "name": "LinnetCodes"
+  },
+  "license": "MIT",
+  "skills": "./skills/"
+}

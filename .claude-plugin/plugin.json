@@ -1,0 +1,12 @@
+{
+  "name": "grill-me",
+  "version": "1.0.0",
+  "description": "A Claude Code plugin for relentlessly stress-testing plans, decisions, and ideas.",
+  "license": "MIT",
+  "skills": [
+    "./skills/grilling",
+    "./skills/grill-me",
+    "./skills/grill-with-docs",
+    "./skills/domain-modeling"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "grill-me-marketplace",
+  "owner": {
+    "name": "LinnetCodes"
+  },
+  "metadata": {
+    "description": "Skills for stress-testing plans, decisions, and ideas.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "grill-me",
+      "description": "Relentlessly stress-test plans, decisions, and ideas before implementation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "LinnetCodes"
+      },
+      "license": "MIT",
+      "source": ".",
+      "skills": "skills/"
+    }
+  ]
+}

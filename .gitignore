@@ -1,0 +1,22 @@
+# Local agent configuration
+opencode.json
+opencode.jsonc
+.claude/settings.local.json
+
+# Dependencies and local runtime files
+node_modules/
+.opencode/node_modules/
+*.log
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
